@@ -1,9 +1,28 @@
+- repo: homebrew
+  srcname: msgvault
+  visiblename: msgvault
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Archive a lifetime of email and chat with offline search and analytics
+- repo: vaur
+  srcname: msgvault-bin
+  binname: msgvault-bin
+  visiblename: msgvault-bin
+  version: 0.28.0
+  origversion: 0.28.0-1
+  status: outdated
+  summary: Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB.
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: msgvault-bin
   binname: msgvault-bin
   visiblename: msgvault-bin
-  version: 0.27.0
-  origversion: 0.27.0-1
+  version: 0.29.0
+  origversion: 0.29.0-1
   status: newest
   summary: Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB.
   maintainers:
@@ -13,14 +32,7 @@
 - repo: homebrew
   srcname: msgvault
   visiblename: msgvault
-  version: 0.27.0
+  version: 0.29.0
   origversion: null
   status: newest
-  summary: Archive a lifetime of email and chat with offline search and analytics
-- repo: homebrew
-  srcname: msgvault
-  visiblename: msgvault
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Archive a lifetime of email and chat with offline search and analytics
