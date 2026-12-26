@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 75146605,
       "digest": "sha256:9169a3d178a502fc806c8ee4c36315b06d383f9c5deeee7ffcb78477f74d34e5",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-23T14:38:33Z",
       "updated_at": "2026-12-23T14:38:40Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_darwin_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 68070761,
       "digest": "sha256:edb302d5d8a039de6194cc28818169224162e56a515790cab83af6606b12743c",
-      "download_count": 83,
+      "download_count": 106,
       "created_at": "2026-12-23T14:38:34Z",
       "updated_at": "2026-12-23T14:38:38Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12296,
       "digest": "sha256:fa49f965588ed5e7f75af5d16b71cb96352508e27ba72782719c140d9a4ac39e",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-23T14:38:34Z",
       "updated_at": "2026-12-23T14:38:35Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_darwin_arm64.tar.gz.intoto.jsonl"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 585,
       "digest": "sha256:8806fb69acf1d49e843b4d6340057b58839b3ab62ad1e6f14116a707ad526328",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-23T14:38:34Z",
       "updated_at": "2026-12-23T14:38:35Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_darwin_arm64.tar.gz.macos-notarization.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1347,
       "digest": "sha256:3be15d7a6fa2f182261d74de7e58fcacae6c889c2c211c10fb3e4778a4a11039",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-23T14:38:34Z",
       "updated_at": "2026-12-23T14:38:35Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_darwin_arm64.tar.gz.provenance.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 271794,
       "digest": "sha256:d613014bcc52e55e06ad2aafd2ae34747f8855be331bd0a75e0032e119c12457",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:35Z",
       "updated_at": "2026-12-23T14:38:36Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_darwin_arm64.tar.gz.spdx.json"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 75146521,
       "digest": "sha256:d5c17f9a71fbdf784cc5abe0399f9b8e6de2d6f31edfac69828af319e011a087",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:35Z",
       "updated_at": "2026-12-23T14:38:44Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_homebrew_darwin_amd64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 68070826,
       "digest": "sha256:75a66adb45e8fa95327c09731d4adc841f751e15ba4996628436558b73d20049",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-23T14:38:38Z",
       "updated_at": "2026-12-23T14:38:42Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_homebrew_darwin_arm64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 12460,
       "digest": "sha256:22c6868ed2321238551817de4767b05d245d5a8d8148315705b21e96a8b2a492",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:39Z",
       "updated_at": "2026-12-23T14:38:39Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_homebrew_darwin_arm64.tar.gz.intoto.jsonl"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 594,
       "digest": "sha256:1da1d25e2f5ab25c85f0fccc8c365c11e971a7c7b12225aa5364e05bcb7e69fd",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:39Z",
       "updated_at": "2026-12-23T14:38:40Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_homebrew_darwin_arm64.tar.gz.macos-notarization.json"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 1374,
       "digest": "sha256:4b87952d0550dee3ea542220b868822ca270a9394a3ba9962a5bb9fa3cc199e9",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:40Z",
       "updated_at": "2026-12-23T14:38:41Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_homebrew_darwin_arm64.tar.gz.provenance.json"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 273432,
       "digest": "sha256:f009849aa61ef259e614930513802bb87d9479465986b3a7ff7c466664edce66",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:40Z",
       "updated_at": "2026-12-23T14:38:41Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_homebrew_darwin_arm64.tar.gz.spdx.json"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 76300675,
       "digest": "sha256:c426fea65c551446fb5ecd4b1e41b69329d5d7f216d09e7af64a7d2c2e7960b1",
-      "download_count": 1736,
+      "download_count": 2184,
       "created_at": "2026-12-23T14:38:44Z",
       "updated_at": "2026-12-23T14:38:49Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_linux_amd64.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 12188,
       "digest": "sha256:cd7cbacf6d959de36f96d2aef24801a09df6f3c1d14c45135691f83460e34f7c",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-23T14:38:45Z",
       "updated_at": "2026-12-23T14:38:45Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_linux_amd64.tar.gz.intoto.jsonl"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 1344,
       "digest": "sha256:33ffcba0f1a51283f44c1d61327f1712669ce2adc2dd5b4c08e0557d8cc642cd",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-23T14:38:45Z",
       "updated_at": "2026-12-23T14:38:46Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_linux_amd64.tar.gz.provenance.json"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 70154491,
       "digest": "sha256:63c386ae4c582cf93b1d50430af3780d0a282ccc9e7cacc94dbbc6ff12e44dbd",
-      "download_count": 29,
+      "download_count": 33,
       "created_at": "2026-12-23T14:38:46Z",
       "updated_at": "2026-12-23T14:38:54Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_linux_arm64.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 76511248,
       "digest": "sha256:d989dc3d45f424d64c3ed018e7ef969e765a58682aba15c18f5f5ebb8f29be4f",
-      "download_count": 109,
+      "download_count": 152,
       "created_at": "2026-12-23T14:38:49Z",
       "updated_at": "2026-12-23T14:39:16Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_windows_amd64.zip"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 12276,
       "digest": "sha256:555b422ba7ecd4dccc08afca1a3c0630dc066a9735cb4ff6f2d55eb1774ff9cb",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:50Z",
       "updated_at": "2026-12-23T14:38:50Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_windows_amd64.zip.intoto.jsonl"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 1344,
       "digest": "sha256:cda24eef0054f7625eea1593022bbedf424d91378811e56c7f1141d599fb7d9e",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:50Z",
       "updated_at": "2026-12-23T14:38:50Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_windows_amd64.zip.provenance.json"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 274128,
       "digest": "sha256:2e967d8f8d79464e77cb6b0aada2aebef54bee4296bc23f4baac4dd574eb2a86",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-23T14:38:51Z",
       "updated_at": "2026-12-23T14:38:51Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_windows_amd64.zip.spdx.json"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 67186449,
       "digest": "sha256:af7832edf2886ce3cba6647b8ccd131da79dfb89f6e03426367377b44fb262f4",
-      "download_count": 18,
+      "download_count": 20,
       "created_at": "2026-12-23T14:38:51Z",
       "updated_at": "2026-12-23T14:39:01Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/msgvault_0.29.0_windows_arm64.zip"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 5527,
       "digest": "sha256:558a97ccdd3281a48a702ab35f2fa4e771d94ea1509774224fa81d4fcfcc3f65",
-      "download_count": 275,
+      "download_count": 383,
       "created_at": "2026-12-23T14:38:53Z",
       "updated_at": "2026-12-23T14:38:53Z",
       "browser_download_url": "https://github.com/kenn-io/msgvault/releases/download/v0.29.0/SHA256SUMS"
