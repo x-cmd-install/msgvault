@@ -14,14 +14,14 @@ x install msgvault
 
 ## Code insight
 
-Total: **1,804,488** lines of code across **7207** files in the top 5 languages.
+Total: **1,812,348** lines of code across **7331** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,570,771 | 89,374 | 131,834 | 5347 |
-| TypeScript | 107,044 | 8,820 | 8,555 | 1693 |
-| Yaml | 79,352 | 0 | 0 | 4 |
-| Svelte | 11,148 | 94 | 517 | 162 |
+| Go | 1,578,437 | 89,836 | 132,635 | 5469 |
+| TypeScript | 106,951 | 8,833 | 8,543 | 1695 |
+| Yaml | 79,542 | 0 | 0 | 4 |
+| Svelte | 11,167 | 95 | 517 | 162 |
 | C | 10,380 | 963 | 688 | 1 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,804,488** lines of code across **7207** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.29.0` (2026-12-23)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 50
 
 ## Popularity
 
-- **Stars**: 2,273 · **Forks**: 204 · **Open issues**: 1,938 · **Contributors**: 87
+- **Stars**: 2,274 · **Forks**: 204 · **Open issues**: 1,958 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 2482 · **Open PRs**: 43 · **Closed issues**: 1332 · **Open issues**: 606 · **Commits**: 2625
+- **Releases**: 46 · **Merged PRs**: 2548 · **Open PRs**: 51 · **Closed issues**: 1341 · **Open issues**: 617 · **Commits**: 2692
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 46 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 46 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 46 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 46 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -119,4 +119,4 @@ Install metadata for msgvault lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:47:20Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:23:24Z._
